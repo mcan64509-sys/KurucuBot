@@ -1,8 +1,8 @@
 {
   "name": "no-respect-bot",
-  "version": "3.0.1",
+  "version": "4.0.0",
   "private": true,
-  "description": "NO RESPECT Discord sunucu kurulumu, rol seçimi ve ticket botu.",
+  "description": "NO RESPECT international gaming community beta",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
